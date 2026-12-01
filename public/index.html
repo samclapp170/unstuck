@@ -1,464 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unstuck — Tech Help from Sam Clapp</title>
-<meta name="description" content="Friendly, plain-language tech help in Atlanta. Get more out of the devices, apps, and services you already have. Sessions start at $40.">
-
-<meta property="og:title" content="Unstuck — Tech Help from Sam Clapp">
-<meta property="og:description" content="Get more out of the tech you already have. Friendly, plain-language help in Atlanta. Sessions start at $40.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://unstuck.samclapp.net/">
-
-<!-- Seven-stroke mark as an inline favicon, so this page has no external image dependencies -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 124 62'%3E%3Cline x1='14' y1='56' x2='14' y2='36' stroke='%23223A80' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='30' y1='56' x2='30' y2='20' stroke='%237C2E2C' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='46' y1='56' x2='46' y2='28' stroke='%23D7A82E' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='62' y1='56' x2='62' y2='12' stroke='%232F6742' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='78' y1='56' x2='78' y2='24' stroke='%23223A80' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='94' y1='56' x2='94' y2='16' stroke='%237C2E2C' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='110' y1='56' x2='110' y2='32' stroke='%23D7A82E' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
-
+<title>Sam Clapp — SAP, change management and process improvement leader</title>
+<meta name="description" content="Sam Clapp, Atlanta. 24 years at Coca-Cola owning SAP Sales & Distribution and Order-to-Cash; led an S/4HANA migration for 5,000 users. Open to change management consulting, SAP SD consulting, and IT or process improvement leadership.">
+<meta property="og:title" content="Sam Clapp — SAP, change management and process improvement leader">
+<meta property="og:description" content="24 years at Coca-Cola. Led the S/4HANA migration for 5,000 users and the change programs that got people using it.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ink:     #241F1A;
-    --kraft:   #E6D4AC;
-    --cobalt:  #223A80;
-    --oxblood: #7C2E2C;
-    --ochre:   #D7A82E;
-    --pine:    #2F6742;
-    --cream:   #F3EEE4;
-    --paper:   #FBF8F1;
-    --rule:    #EDE6D7;
-    --muted:   #5C564D;
-  }
+  :root{--ink:#241F1A;--paper:#FBF8F1;--cream:#F3EEE4;--line:#E6DECB;--muted:#5C564D;
+        --cobalt:#223A80;--oxblood:#7C2E2C;--ochre:#D7A82E;--ochre-text:#8A6410;--pine:#2F6742}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Hanken Grotesk',system-ui,sans-serif;line-height:1.6;font-size:17px;-webkit-text-size-adjust:100%}
+  a{color:var(--cobalt);text-underline-offset:3px}
+  a:focus-visible,summary:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:3px}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
 
-  * { box-sizing: border-box; }
+  /* header */
+  header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px;max-width:960px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+  .brand span{font-family:'Spectral',serif;font-size:20px;font-weight:500;color:var(--ink)}
+  nav{display:flex;align-items:center;gap:18px;font-size:15px;white-space:nowrap}
+  nav a:not(.btn){color:var(--muted);text-decoration:none;padding:8px 0}
+  nav a:not(.btn):hover{color:var(--ink);text-decoration:underline}
 
-  html { -webkit-text-size-adjust: 100%; }
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;min-height:44px;background:var(--cobalt);color:#fff;text-decoration:none;font-weight:500;font-size:16px;padding:0 20px;border-radius:6px;border:1.5px solid var(--cobalt)}
+  .btn:hover{background:#1A2D66;border-color:#1A2D66}
+  .btn.alt{background:transparent;color:var(--cobalt)}
+  .btn.alt:hover{background:#EEF0F7}
+  nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 
-  body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
-  }
+  /* hero */
+  .hero{max-width:960px;margin:0 auto;padding:56px 24px 0}
+  .hero h1{font-family:'Spectral',serif;font-weight:500;font-size:clamp(34px,6.4vw,58px);line-height:1.12;letter-spacing:-.012em;margin:0 0 20px;max-width:16em;text-wrap:balance}
+  .hero .lede{font-size:19px;color:var(--muted);max-width:34em;margin:0 0 28px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+  .reach{font-size:15px;color:var(--muted);margin:0 0 44px}
+  .reach a{color:var(--ink)}
+  .reach span{white-space:nowrap}
 
-  .wrap {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 0 22px;
-  }
+  /* the seven bars: the one moving thing on the page */
+  .bars{display:flex;align-items:flex-end;gap:clamp(10px,3vw,28px);height:clamp(84px,16vw,150px);margin:0 0 0;border-bottom:1px solid var(--line);padding-bottom:0}
+  .bars i{flex:1;border-radius:5px 5px 0 0;transform-origin:bottom;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+  .bars i:nth-child(1){height:44%;background:var(--cobalt);animation-delay:.05s}
+  .bars i:nth-child(2){height:78%;background:var(--oxblood);animation-delay:.12s}
+  .bars i:nth-child(3){height:62%;background:var(--ochre);animation-delay:.19s}
+  .bars i:nth-child(4){height:100%;background:var(--pine);animation-delay:.26s}
+  .bars i:nth-child(5){height:72%;background:var(--cobalt);animation-delay:.33s}
+  .bars i:nth-child(6){height:90%;background:var(--oxblood);animation-delay:.40s}
+  .bars i:nth-child(7){height:56%;background:var(--ochre);animation-delay:.47s}
+  @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @media (prefers-reduced-motion:reduce){.bars i{animation:none}html{scroll-behavior:auto}}
 
-  /* ---------- Header ---------- */
+  /* sections */
+  main.wrap{max-width:960px}
+  main section > *{max-width:760px}
+  main section{padding:52px 0 0}
+  h2{font-family:'Spectral',serif;font-weight:500;font-size:clamp(26px,4.4vw,32px);line-height:1.2;margin:0 0 20px}
+  h3{font-family:'Spectral',serif;font-weight:500;font-size:21px;line-height:1.3;margin:0 0 6px}
+  p{margin:0 0 14px}
+  .prose{max-width:38em}
+  .prose p,.prose li{font-family:'Spectral',serif;font-size:19px;line-height:1.65}
 
-  header {
-    background: var(--paper);
-    border-bottom: 1px solid var(--rule);
-    position: sticky;
-    top: 0;
-    z-index: 10;
-  }
-  .header-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    padding: 14px 0;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    text-decoration: none;
-  }
-  .brand svg { display: block; flex: none; }
-  .brand span {
-    font-family: 'Spectral', serif;
-    font-size: 19px;
-    font-weight: 500;
-    color: var(--ink);
-    white-space: nowrap;
-  }
-  .header-call {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 14px;
-    color: var(--oxblood);
-    text-decoration: none;
-    white-space: nowrap;
-    font-weight: 500;
-  }
-  .header-call:hover { text-decoration: underline; }
+  .proof{list-style:none;margin:0;padding:0}
+  .proof li{font-family:'Spectral',serif;font-size:21px;line-height:1.45;padding:16px 0;border-top:1px solid var(--line)}
+  .proof li:last-child{border-bottom:1px solid var(--line)}
+  .proof b{font-weight:600}
 
-  /* ---------- Hero ---------- */
+  /* experience: dates in the margin, roles beside them */
+  .roles{margin:0;padding:0;list-style:none}
+  .roles li{display:grid;grid-template-columns:9.5em 1fr;gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}
+  .roles .when{font-size:15px;color:var(--muted);padding-top:3px}
+  .roles .where{font-size:15px;color:var(--muted);margin:0 0 6px}
+  .roles p{margin:0;max-width:34em}
+  @media (max-width:600px){.roles li{grid-template-columns:1fr}}
 
-  .hero { padding: 44px 0 8px; }
+  .creds{display:grid;grid-template-columns:9.5em 1fr;gap:10px 24px;margin:0}
+  .creds dt{font-size:15px;color:var(--muted);padding-top:2px}
+  .creds dd{margin:0}
+  @media (max-width:600px){.creds{grid-template-columns:1fr;gap:2px}.creds dd{margin-bottom:12px}}
 
-  .eyebrow {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 14px;
-  }
+  .beyond{margin-top:64px;padding-top:8px;border-top:1px solid var(--ink)}
+  .beyond > p.intro{max-width:34em;color:var(--muted)}
+  .item{padding:26px 0;border-top:1px solid var(--line)}
+  .item:first-of-type{border-top:0}
+  .note{background:var(--cream);border-left:3px solid var(--ochre);padding:12px 16px;border-radius:0 6px 6px 0;font-size:15px;color:var(--muted);max-width:34em}
+  .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+  details{margin-top:16px}
+  summary{cursor:pointer;color:var(--cobalt);font-weight:500;min-height:44px;display:flex;align-items:center}
+  .embed{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+  .embed iframe{display:block;width:100%;height:480px;border:0}
 
-  h1 {
-    font-family: 'Spectral', serif;
-    font-weight: 600;
-    font-size: clamp(30px, 7vw, 44px);
-    line-height: 1.14;
-    margin: 0 0 18px;
-    letter-spacing: -0.01em;
-  }
+  footer{margin-top:72px;padding:28px 0 56px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+  footer .wrap{max-width:960px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 
-  .lede {
-    font-size: clamp(17px, 2.4vw, 19px);
-    line-height: 1.6;
-    color: #3A342C;
-    margin: 0 0 28px;
-  }
-  .lede strong { color: var(--ink); font-weight: 600; }
-
-  /* ---------- Call to action ---------- */
-
-  .cta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 12px;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-    padding: 15px 26px;
-    border-radius: 999px;
-    font-size: 17px;
-    font-weight: 600;
-    text-decoration: none;
-    border: 1.5px solid transparent;
-    transition: transform .12s ease, background .12s ease;
-    min-height: 52px;          /* comfortable tap target */
-    flex: 0 0 auto;
-  }
-  .btn:active { transform: translateY(1px); }
-  .btn-primary {
-    background: var(--ink);
-    color: var(--cream);
-  }
-  .btn-primary:hover { background: #3A322A; }
-  .btn-secondary {
-    background: transparent;
-    color: var(--ink);
-    border-color: #D8CDB4;
-  }
-  .btn-secondary:hover { background: var(--cream); }
-
-  .cta-note {
-    font-size: 14.5px;
-    color: var(--muted);
-    margin: 0 0 40px;
-  }
-
-  /* ---------- Featured block ---------- */
-
-  .featured {
-    background: var(--kraft);
-    border: 1px solid #D9C79C;
-    border-radius: 14px;
-    padding: 22px 24px;
-    margin-bottom: 44px;
-  }
-  .featured h2 {
-    font-family: 'Hanken Grotesk', sans-serif;
-    font-size: 17px;
-    font-weight: 600;
-    margin: 0 0 8px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    line-height: 1.35;
-  }
-  .featured h2::before {
-    content: "";
-    width: 11px; height: 11px;
-    border-radius: 50%;
-    background: var(--ochre);
-    flex: none;
-  }
-  .featured p { margin: 0; font-size: 16px; color: #423B32; }
-
-  /* ---------- Sections ---------- */
-
-  section { margin-bottom: 46px; }
-
-  h2.section-title {
-    font-family: 'Spectral', serif;
-    font-size: 25px;
-    font-weight: 600;
-    margin: 0 0 20px;
-  }
-
-  .services {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px 30px;
-  }
-  .service h3 {
-    font-size: 16.5px;
-    font-weight: 600;
-    margin: 0 0 5px;
-    display: flex;
-    align-items: center;
-    gap: 9px;
-  }
-  .service h3::before {
-    content: "";
-    width: 9px; height: 9px;
-    border-radius: 50%;
-    flex: none;
-    background: var(--c, var(--cobalt));
-  }
-  .service p {
-    margin: 0;
-    padding-left: 18px;   /* aligns with title text, clear of the dot */
-    font-size: 15.5px;
-    color: #4A443B;
-    line-height: 1.55;
-  }
-
-  /* ---------- Safety snapshot ---------- */
-
-  .snapshot {
-    border: 1px solid #D8CDB4;
-    border-left: 4px solid var(--pine);
-    border-radius: 12px;
-    padding: 20px 22px;
-    background: #fff;
-  }
-  .snapshot p { margin: 0 0 10px; font-size: 16px; color: #423B32; }
-  .snapshot p:last-child { margin-bottom: 0; }
-  .snapshot ul { margin: 0 0 12px; padding-left: 20px; font-size: 16px; color: #423B32; }
-  .snapshot li { margin-bottom: 4px; }
-  .snapshot .aside { font-size: 15px; color: var(--muted); }
-
-  /* ---------- Pricing ---------- */
-
-  .pricing {
-    background: var(--ink);
-    color: var(--cream);
-    border-radius: 16px;
-    padding: 28px 26px;
-  }
-  .pricing .label {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 1.6px;
-    text-transform: uppercase;
-    color: var(--ochre);
-    margin-bottom: 8px;
-  }
-  .price {
-    font-family: 'Spectral', serif;
-    font-size: 40px;
-    font-weight: 600;
-    line-height: 1;
-    margin-bottom: 6px;
-  }
-  .price span {
-    font-family: 'Hanken Grotesk', sans-serif;
-    font-size: 16px;
-    font-weight: 400;
-    color: var(--kraft);
-    margin-left: 8px;
-  }
-  .price-sub {
-    font-size: 15px;
-    color: var(--kraft);
-    margin-bottom: 18px;
-  }
-  .price-terms {
-    border-top: 1px solid #443C33;
-    padding-top: 16px;
-    font-size: 15px;
-    color: #DCCFB2;
-    margin: 0;
-  }
-
-  /* ---------- Footer ---------- */
-
-  footer {
-    border-top: 1px solid var(--rule);
-    padding: 30px 0 46px;
-    font-size: 15px;
-    color: var(--muted);
-  }
-  .footer-cta {
-    font-family: 'Spectral', serif;
-    font-style: italic;
-    font-size: 19px;
-    color: var(--ink);
-    margin: 0 0 14px;
-  }
-  .footer-contact {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 15px;
-    line-height: 1.9;
-  }
-  .footer-contact a { color: var(--oxblood); text-decoration: none; }
-  .footer-contact a:hover { text-decoration: underline; }
-  .footer-area { margin-top: 16px; font-size: 14px; }
-
-  /* ---------- Mobile ---------- */
-
-  @media (max-width: 620px) {
-    body { font-size: 16.5px; }
-    .services { grid-template-columns: 1fr; gap: 18px; }
-    .hero { padding-top: 32px; }
-    .btn { flex: 1 1 100%; }
-    .header-call { font-size: 13px; }
-    .brand span { font-size: 17px; }
-    .featured, .pricing, .snapshot { padding: 20px; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    * { transition: none !important; }
-  }
+  @media (max-width:420px){.brand svg{display:none}nav{gap:14px}}
 </style>
 </head>
 <body>
+<header><div class="wrap">
+  <a class="brand" href="/" aria-label="Sam Clapp, home">
+    <svg width="40" height="20" viewBox="0 0 124 62" fill="none" aria-hidden="true">
+      <line x1="14" y1="56" x2="14" y2="36" stroke="#223A80" stroke-width="5" stroke-linecap="round"/>
+      <line x1="30" y1="56" x2="30" y2="20" stroke="#7C2E2C" stroke-width="5" stroke-linecap="round"/>
+      <line x1="46" y1="56" x2="46" y2="28" stroke="#D7A82E" stroke-width="5" stroke-linecap="round"/>
+      <line x1="62" y1="56" x2="62" y2="12" stroke="#2F6742" stroke-width="5" stroke-linecap="round"/>
+      <line x1="78" y1="56" x2="78" y2="24" stroke="#223A80" stroke-width="5" stroke-linecap="round"/>
+      <line x1="94" y1="56" x2="94" y2="16" stroke="#7C2E2C" stroke-width="5" stroke-linecap="round"/>
+      <line x1="110" y1="56" x2="110" y2="32" stroke="#D7A82E" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <span>Sam Clapp</span>
+  </a>
+  <nav aria-label="Page">
+    <a href="#beyond-work">Beyond work</a>
+    <a class="btn" href="mailto:samlclapp@gmail.com">Email Sam</a>
+  </nav>
+</div></header>
 
-<header>
-  <div class="wrap header-inner">
-    <a class="brand" href="/">
-      <svg width="44" height="23" viewBox="0 0 124 62" fill="none" aria-hidden="true">
-        <line x1="14"  y1="56" x2="14"  y2="36" stroke="#223A80" stroke-width="6" stroke-linecap="round"/>
-        <line x1="30"  y1="56" x2="30"  y2="20" stroke="#7C2E2C" stroke-width="6" stroke-linecap="round"/>
-        <line x1="46"  y1="56" x2="46"  y2="28" stroke="#D7A82E" stroke-width="6" stroke-linecap="round"/>
-        <line x1="62"  y1="56" x2="62"  y2="12" stroke="#2F6742" stroke-width="6" stroke-linecap="round"/>
-        <line x1="78"  y1="56" x2="78"  y2="24" stroke="#223A80" stroke-width="6" stroke-linecap="round"/>
-        <line x1="94"  y1="56" x2="94"  y2="16" stroke="#7C2E2C" stroke-width="6" stroke-linecap="round"/>
-        <line x1="110" y1="56" x2="110" y2="32" stroke="#D7A82E" stroke-width="6" stroke-linecap="round"/>
-      </svg>
-      <span>Unstuck</span>
-    </a>
-    <a class="header-call" href="tel:+16785155721">678.515.5721</a>
+<div class="hero">
+  <h1>I move large organizations onto new systems and get people using them.</h1>
+  <p class="lede">24 years at Coca-Cola, most of it owning SAP Sales &amp; Distribution and Order-to-Cash for North America. I’m looking for roles in organizational change management consulting, SAP SD consulting, and IT or process improvement leadership. Based in Atlanta.</p>
+  <div class="actions">
+    <a class="btn" href="mailto:samlclapp@gmail.com">Email Sam</a>
+    <a class="btn alt" href="/files/Sam-Clapp-Resume.pdf" download>Download résumé (PDF)</a>
   </div>
-</header>
+  <p class="reach"><span><a href="tel:+14048085270">(404) 808-5270</a></span> &nbsp;&middot;&nbsp; <span><a href="https://linkedin.com/in/samclapp" rel="noopener">linkedin.com/in/samclapp</a></span></p>
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
 
-<main class="wrap">
+<main class="wrap" id="top">
+  <section aria-labelledby="proof-h">
+    <h2 id="proof-h">What I’ve delivered</h2>
+    <ul class="proof">
+      <li>Led the S/4HANA migration for <b>5,000 users</b> across a portfolio of 250+ beverage brands.</li>
+      <li>Brought <b>500 plant users</b> onto new SAP processes with no loss of continuity.</li>
+      <li>Governed <b>five technology partners</b>, about $5M in spend, with executive reporting and benefits tracking.</li>
+      <li>Connected <b>150 trading partners</b> by EDI, including the largest customers.</li>
+    </ul>
+  </section>
 
-  <div class="hero">
-    <div class="eyebrow">Unstuck &middot; Tech help from Sam Clapp</div>
-    <h1>Get more out of the tech you already have.</h1>
-    <p class="lede">
-      Most tech headaches aren't solved by buying something new — they're solved by using what
-      you've already got more effectively. I help people <strong>fix what's broken</strong>,
-      <strong>streamline how they work</strong>, and <strong>set up tools</strong> that actually
-      make life easier — from a quick account fix to a full home network build.
-    </p>
-
-    <div class="cta">
-      <a class="btn btn-primary" href="/start">Tell me what's going on</a>
-      <a class="btn btn-secondary" href="sms:+16785155721?body=Hi%20Sam,%20I%20could%20use%20some%20help.">Or call / text</a>
-    </div>
-    <p class="cta-note">
-      A short form, about three minutes. Answer what you can and skip what you can't &mdash;
-      &ldquo;I don&rsquo;t know&rdquo; is a fine answer to anything technical.
-    </p>
-  </div>
-
-  <div class="featured">
-    <h2>First, get more from what you already own</h2>
-    <p>
-      If your devices, apps, and subscriptions aren't working as well as they could &mdash; or the
-      routine around them is clunky &mdash; I'll find the friction and clean it up before
-      recommending anything new to buy.
-    </p>
-  </div>
-
-  <section>
-    <h2 class="section-title">Where I can help</h2>
-    <div class="services">
-      <div class="service" style="--c: var(--cobalt);">
-        <h3>Troubleshooting &amp; fixes</h3>
-        <p>Phone, laptop, desktop, or account acting up? I diagnose it and fix it.</p>
-      </div>
-      <div class="service" style="--c: var(--oxblood);">
-        <h3>Home network &amp; smart home</h3>
-        <p>Wi-Fi dead zones, router setups, and smart home automation with Home Assistant.</p>
-      </div>
-      <div class="service" style="--c: var(--pine);">
-        <h3>Self-hosted cloud &amp; media</h3>
-        <p>Your own private alternative to Google Drive or iCloud, and a music library you stream yourself — no subscription.</p>
-      </div>
-      <div class="service" style="--c: var(--cobalt);">
-        <h3>AI agents &amp; automation</h3>
-        <p>Personal AI assistants and automations that take the busywork off your plate, set up the way you want.</p>
-      </div>
-      <div class="service" style="--c: var(--ochre);">
-        <h3>Custom databases &amp; catalogs</h3>
-        <p>Got a collection or inventory to track — books, gear, records? I'll build a simple database made for exactly what you need.</p>
-      </div>
-      <div class="service" style="--c: var(--oxblood);">
-        <h3>Better processes &amp; habits</h3>
-        <p>Sometimes the fix isn't technical — it's the routine around the tool. I'll help you find a simpler way to do it.</p>
-      </div>
+  <section id="resume" aria-labelledby="exp-h">
+    <h2 id="exp-h">Experience</h2>
+    <p class="prose" style="font-family:'Spectral',serif;font-size:19px">I work best between Finance, Supply Chain and Technology: turning complex systems into clear roadmaps, and getting cross-functional teams to adopt them.</p>
+    <ul class="roles">
+      <li>
+        <div class="when">Jun 2024 to now</div>
+        <div>
+          <h3>Founder, Unstuck</h3>
+          <p class="where">Also Vice President, Atlanta Philharmonic Orchestra</p>
+          <p>Personal tech consulting for individuals and church ministry teams, including home networks, smart-home setup, AI-enabled workflow automation and digital signage. On the orchestra board, I advise on operational clarity and stakeholder alignment.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">May 2022 to Jun 2024</div>
+        <div>
+          <h3>Director, Global Sales &amp; Distribution Systems</h3>
+          <p class="where">The Coca-Cola Company</p>
+          <p>Owned strategy and operations for SAP SD and Order-to-Cash across North America. Led the S/4HANA migration, built the systems roadmap with Finance, Supply Chain, Procurement and Commercial, and led change management for 500 plant users.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">Jun 2018 to May 2022</div>
+        <div>
+          <h3>SAP SD Team Lead</h3>
+          <p class="where">The Coca-Cola Company</p>
+          <p>Led six SAP analysts through three major release cycles a year. Built an emergency COVID-19 process that let Coca-Cola sell hand sanitizer to McDonald’s within days of the request.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">Sep 2006 to Jun 2018</div>
+        <div>
+          <h3>SAP Data Analyst</h3>
+          <p class="where">The Coca-Cola Company</p>
+          <p>Built and owned 30 performance dashboards used daily by 150 customer service representatives, and became the person people called to find root causes fast.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">Jul 1998 to Sep 2006</div>
+        <div>
+          <h3>SAP Training Consultant &amp; Education Specialist</h3>
+          <p class="where">The Coca-Cola Company</p>
+          <p>Designed and delivered global SAP end-user training across four continents for Project Infinity.</p>
+        </div>
+      </li>
+    </ul>
+    <dl class="creds" style="border-top:1px solid var(--line);padding-top:20px;margin-top:0">
+      <dt>Education</dt><dd>B.A., Humanities, cum laude, Vanderbilt University</dd>
+      <dt>Certifications</dt><dd>CSCP (APICS), CAPM (PMI), SAP Certified Application Associate in Customer Fulfillment (OTC), Harvard Leap 2.0 Leadership Program</dd>
+      <dt>Strengths</dt><dd>SAP S/4HANA, SAP SD, EDI integration, organizational change management, business process reengineering, vendor governance, generative AI and workflow automation</dd>
+    </dl>
+    <div class="actions" style="margin-top:28px">
+      <a class="btn alt" href="/files/Sam-Clapp-Resume.pdf" target="_blank" rel="noopener">Open the full résumé (PDF)</a>
+      <a class="btn alt" href="https://tools.samclapp.net/">Tools I’ve built</a>
     </div>
   </section>
 
-  <section id="snapshot">
-    <h2 class="section-title">Before I touch anything</h2>
-    <div class="snapshot">
-      <p>
-        At the start of an in-person visit, I take a quick <strong>safety snapshot</strong> of your
-        computer from a USB drive. It takes about a minute and runs while we talk. If anything goes
-        sideways, I know exactly how your computer was set up and where every file belonged.
-      </p>
-      <ul>
-        <li><strong>What it records:</strong> which apps are installed, the names and locations of your
-          files and folders, and settings like printers, Wi-Fi network names, and browser bookmarks.</li>
-        <li><strong>What it doesn't:</strong> your documents, photos, email, or passwords. It only
-          reads; nothing on your computer is changed.</li>
-        <li><strong>Who can see it:</strong> only me. It's encrypted the moment it's saved, so it's
-          unreadable if the drive is ever lost.</li>
-        <li><strong>How long it's kept:</strong> 30 days, then it's deleted automatically.</li>
-      </ul>
-      <p class="aside">Rather I skip it? Just say so &mdash; it's your call.</p>
+  <section class="beyond" id="beyond-work" aria-labelledby="bw-h">
+    <h2 id="bw-h" style="margin-top:36px">Beyond work</h2>
+    <p class="intro">I make choral editions in Dorico and put together the weekly order of worship at Oakhurst Baptist Church.</p>
+
+    <div class="item" id="te-deum">
+      <h3>Dvořák, <em>Te Deum</em>: a new edition</h3>
+      <p class="prose" style="max-width:34em">The public-domain edition is old and muddy, with questionable text and note values. I made a fresh edition in Dorico that matches the public-domain score page for page, so the two can sit side by side in rehearsal.</p>
+      <p class="note">It’s a rehearsal score, not an accompanist edition. An accompanist edition and a more freely laid-out one are planned.</p>
+      <div class="row">
+        <a class="btn" href="/files/Te-Deum-Ed2.pdf" target="_blank" rel="noopener">Open the score (PDF)</a>
+        <a class="btn alt" href="/files/Te-Deum-Ed2.pdf" download>Download</a>
+      </div>
+    </div>
+
+    <div class="item" id="choir">
+      <h3>Sanctuary Choir calendar</h3>
+      <p>The rehearsal schedule.</p>
+      <details>
+        <summary>Show the calendar</summary>
+        <div class="embed"><iframe src="https://www.google.com/calendar/embed?color=%23fbe983&amp;embed_style=WyJhdDplbWI6c3QiLCIjZTBlMGUwIiwiI2VkZWRlZCIsIiM0MTg0ZjMiLCJyb2JvdG8iLCIjNjM2MzYzIiw1MDAsIiNmZmYiXQo&amp;eopt=0&amp;mode=agenda&amp;showCalendars=1&amp;showPrint=0&amp;showTz=0&amp;src=ca1cugpo16fhc2gta5996ok6q9ekl17l@import.calendar.google.com" title="Sanctuary Choir calendar" loading="lazy"></iframe></div>
+      </details>
+      <p style="margin-top:12px"><a href="https://www.google.com/calendar/embed?color=%23fbe983&amp;src=ca1cugpo16fhc2gta5996ok6q9ekl17l@import.calendar.google.com" target="_blank" rel="noopener">Open the calendar in a new window</a></p>
+    </div>
+
+    <div class="item" id="worship">
+      <h3>Oakhurst Order of Worship</h3>
+      <p>I put together the digital order of worship every week.</p>
+      <div class="row"><a class="btn alt" href="http://qr.oakhurstbaptist.org/oow">Open this week’s digital version</a></div>
     </div>
   </section>
-
-  <section>
-    <h2 class="section-title">What it costs</h2>
-    <div class="pricing">
-      <div class="label">First session</div>
-      <div class="price">$40<span>up to an hour</span></div>
-      <div class="price-sub">$75/hr after that &middot; $50/hr remote</div>
-      <p class="price-terms">
-        No subscriptions, no contracts. Bigger projects get a written quote before any work
-        starts, and I never buy anything on your behalf without your sign-off first.
-      </p>
-    </div>
-  </section>
-
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="footer-cta">Have something that's bugging you? Let's fix it.</p>
-    <div class="footer-contact">
-      <a href="sms:+16785155721?body=Hi%20Sam,%20I%20could%20use%20some%20help.">678.515.5721</a><br>
-      <a href="mailto:samlclapp@gmail.com?subject=Unstuck">samlclapp@gmail.com</a>
-    </div>
-    <div class="footer-area">
-      Serving Grant Park, Cabbagetown, Decatur, Tucker, and all points between.<br>
-      Creative problem-solving and process improvement &middot; References available.
-    </div>
-  </div>
-</footer>
-
+<footer><div class="wrap">
+  <span>© Sam Clapp, Atlanta</span>
+  <span><a href="mailto:samlclapp@gmail.com">Email</a> &nbsp;&middot;&nbsp; <a href="https://tools.samclapp.net/">Tools</a> &nbsp;&middot;&nbsp; <a href="https://unstuck.samclapp.net/">Unstuck</a></span>
+</div></footer>
 </body>
 </html>
